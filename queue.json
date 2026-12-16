@@ -1494,9 +1494,9 @@
     ],
     "platforms": {
       "instagram": {
-        "status": "pending",
+        "status": "published",
         "attempts": 0,
-        "published_id": null,
+        "published_id": "18101701583482198",
         "last_error": null
       }
     }
